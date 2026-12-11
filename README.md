@@ -2,7 +2,8 @@
 
 # 👑 Mr Jawad | Swat Cyber Security King
 ### ⚡ Hacker from Swat Pakistan
-**Ethical Hacking | Termux | Python**
+**Ethical Hacking | Termux | Python**🎯 My Mission: Learn, Hack, Secure & Grow
+⚠️ All Tools For Education Only
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Swat+Ka+Hacker;Cyber+Security+KING;Ethical+Hacker+From+Swat)
 
